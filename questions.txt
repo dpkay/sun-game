@@ -1,0 +1,137 @@
+QUESTIONS ABOUT THE SUN GAME
+============================
+Answer inline under each question (after the "A:"). Skip any you don't care
+about — I'll pick sensible defaults for anything left blank.
+
+
+--- THE KID & HOW HE'LL USE IT ---
+
+1. Can he read yet? Should the app work with zero text (icons, colors,
+   animation only), or is a little text okay if it's simple words?
+A: yes, he can read up to a few sentences as a time.
+
+2. What language should any text/voice be in? (English? German? Both?)
+A: english
+
+3. Will he use it alone, or mostly together with you? (Changes how much
+   explanation the app itself needs to carry.)
+A: probably with me
+
+4. What device will he mostly use — iPad/tablet (touch), laptop with
+   trackpad, or phone? This affects button sizes and interactions.
+A: macbook 13"
+
+5. Should there be sound? (Narration, fun sound effects, background music,
+   or silent?)
+A: sure, sounds great!
+
+
+--- CORE EXPERIENCE ---
+
+6. What's the main mental picture you want him to walk away with? E.g.:
+   (a) "the sun travels in an arc across the sky from east to west"
+   (b) "N/E/S/W are fixed directions around me"
+   (c) both, connected
+A: (c)
+
+7. What viewpoint should the main scene use?
+   (a) Standing-on-the-ground view: horizon, landscape, sun arcing overhead
+   (b) Top-down compass view: kid in the middle, N/E/S/W around him
+   (c) Space view: Earth rotating, showing why the sun "moves"
+   (d) Some combination / switchable
+A: (d), if you're using space, then consider using three.js or webGL for the 3D
+
+8. Should the sun's motion be something he *watches* (press play, time
+   flows, sun moves) or something he *drags* (scrub the sun along its arc
+   with his finger and see the time of day change)?
+A: maybe both
+
+9. How important is the day/night cycle (sunset colors, stars at night,
+   sunrise) vs. just the daytime arc?
+A: not super important but nice to have
+
+10. You mentioned summer vs. winter arcs. Should seasons be a toggle
+    (summer/winter buttons), a slider through the year, or animated
+    automatically?
+A: lets do a slider through the year, with months as ticks
+
+11. You mentioned the southern hemisphere. How should that work — a
+    "travel to Australia" button that flips the arc? Is a globe involved?
+    Or keep it simpler for v1?
+A: can probably keep it simple for v1. maybe just have zurich, singapore and syndey as 3 locations (north hemisphere, equator, south hemisphere)
+
+12. Should the scene reflect where YOU live (roughly correct arc for your
+    latitude), or a generic idealized location?
+A: just use zurich
+
+
+--- GAME vs. TOY ---
+
+13. Should this be a sandbox toy (free play, no goals) or have game
+    elements (quests, quizzes like "tap where the sun rises!", stars/
+    rewards)? Or sandbox first, game layer later?
+A: sandbox is fine
+
+14. If there are challenges, what should they quiz? (Naming directions?
+    Predicting where the sun goes next? Matching season to arc size?)
+A: n/a
+
+15. Any reward mechanic he already loves from other apps? (Stickers,
+    confetti, unlocking characters, collecting things?)
+A: n/a
+
+
+--- LOOK & FEEL ---
+
+16. Art direction: flat & geometric (like Duolingo/Toca Boca), soft &
+    painterly, or simple bold shapes? Any app whose look he loves?
+A: up to you
+
+17. Should there be a character? (A little kid avatar standing in the
+    scene, an animal friend, a smiling sun with a face?)
+A: up to you
+
+18. Landscape flavor for the scene: meadow + house, city, beach,
+    mountains? Anything from your actual surroundings he'd recognize?
+A: meadow+house+mountains and maybe a lake
+
+19. How animated should it be — calm and gentle, or lots of bouncy
+    juicy motion everywhere?
+A: calm and gentle
+
+
+--- SCOPE & TECH ---
+
+20. How big should v1 be — a single polished screen he can play with this
+    weekend, or multiple scenes/levels from the start?
+A: single screen
+
+21. Just for him at home, or might you share it (family, his class, the
+    web)? Affects hosting and polish level.
+A: just for him for now
+
+22. Any tech preferences beyond React+TypeScript? (Vite? Next.js? Plain
+    SVG/CSS animation vs. canvas vs. a library like Pixi? Tailwind?)
+A: up to you
+
+23. Where will it run — just localhost, or deployed somewhere (e.g.
+    Vercel) so he can open it on the iPad easily?
+A: deploy to vercel
+
+24. Accuracy vs. charm: should the sun's path be astronomically honest
+    (correct angles for latitude/season), or cheerfully approximate as
+    long as the concept is right?
+A: cheerfully approximate as
+    long as the concept is right
+
+
+--- ANYTHING ELSE ---
+
+25. What did HE seem most curious about when he asked? (The names of the
+    directions? Why the sun moves? The summer/winter difference?) That's
+    probably the heart of the app.
+A: why the sun moves. he loves spaces and planets.
+
+26. Anything you definitely DON'T want? (No text, no score pressure, no
+    time limits, no scary night scenes...?)
+A: no

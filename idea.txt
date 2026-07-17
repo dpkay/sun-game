@@ -1,0 +1,5 @@
+i have an idea.
+
+my 5 year old just asked me about cardinal directions. for example, what is east, west and south. and how the sun relates to it. for example, the sun rises in the east, goes to the south, and sets in the west. in summer it has a bigger arc, in winter it as a smaller arc. and in the southern hemisphere it rises to the north instead of the south.
+
+he likes playing web apps that are colorful. i woudl like to make a small web app that explains this interactively. it should be in react+typescript.
